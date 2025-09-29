@@ -1,0 +1,4 @@
+**/out.ppm
+**/out.c
+**/*.vm
+zig-c-converter/a.out
